@@ -1,0 +1,10 @@
+# Secrets and personal data - never commit these
+.env
+keys.csv
+raw/
+*.csv
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
